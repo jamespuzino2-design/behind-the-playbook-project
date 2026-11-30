@@ -52,49 +52,122 @@ sensor:{title:'Follow a pulse record',intro:'From a chest strap, to team staff, 
  ],sources:['pulse-tech','catapult','ncaa','greene','hudl','subprocessors','breach-context']}
 };
 const narration={
- vest:[
- 'You walk into school, put on the GPS vest, and connect. You are thinking about practice instead of where the readings will go.',
- 'Your practice location, speed, and distance become a movement record. That record is uploaded into the team’s software.',
- 'The coach checks your speed and distance to plan training. A comparison with teammates can miss differences in your practice tasks.',
- 'Strength and conditioning staff use the report to discuss your workload. You haven’t checked which staff can see it or keep a copy.',
- 'The company behind the software handles the record too. Catapult, for example, says it can use information to develop its products and for some commercial purposes allowed by the team’s agreement.',
- 'Catapult also names companies that help with online storage, backups, and analysis. Your information can go further than the team, and you might not see that whole path.'
+ "vest": [
+  "You arrive at school and a staff member asks you to wear a GPS vest so the team can track practice. You accept the setup and head onto the field without asking when recording stops or who can open the results. It feels like another piece of team equipment, so you assume the information stays with your coaches. That assumption leaves the rest of the data path unexplained.",
+  "The vest records your position during practice and uses that information to calculate speed and distance. Staff upload the session into team software, where it becomes a record linked to you. You return the vest and move on, but the uploaded history remains available under the team’s storage rules. Giving back the equipment does not take back the information.",
+  "The coach opens your report and compares your distance with a teammate’s. You are asked why your total is lower, and you accept extra running without mentioning that you spent part of practice on different drills. In this scenario, the coach treats the difference as a sign you worked less. A record collected to help training is now shaping a judgment about you without the context that could change it.",
+  "Strength and conditioning staff review the report to plan your next workload. You agree to keep sharing future sessions, but do not ask which staff accounts can open your history or download reports. More people may now have access than the coach you pictured at setup. If a report is copied, changing access to the original may not remove that copy.",
+  "The dashboard also depends on a software company that processes the team’s records. You did not choose that company or review the school’s agreement when you put on the vest. Catapult’s published policy, for example, allows product improvement and some additional commercial uses under the team’s contract. Information you thought was just for practice can therefore support purposes you never discussed with your coach.",
+  "The software company may rely on other companies to run storage, backups, or parts of the service. Catapult names providers including Amazon Web Services and Backblaze. You never receive a simple explanation of which providers handle your team’s records or how long copies stay. That makes it harder to follow up about access, deletion, or an exposure after the information leaves school."
  ],
- watch:[
- 'You arrive at school and connect the watch for training. In this scenario, you accept workout and sleep sharing without checking who will receive it.',
- 'Workouts and sleep estimates become records in a personal app and a connected team service. They are no longer only on your wrist.',
- 'The coach sees a recovery summary when planning training. That estimate cannot explain your entire night or how you feel.',
- 'Staff review the workout and recovery information. You haven’t checked who can see what happens outside practice too.',
- 'The app company and the team’s software company may keep different records. You haven’t looked into what each agreement lets them do.',
- 'The platform may use other companies to store or analyze information, or provide AI tools. From the athlete’s side, it can be hard to know where all of it ends up.'
+ "watch": [
+  "At school, staff ask you to connect your smartwatch to help track workouts and recovery. In this scenario, the setup includes both workout records and sleep estimates. You accept both because sharing more seems helpful, without checking whether you can share practice information separately. The team now receives information from outside practice too.",
+  "The watch measures exercise and estimates sleep using the features enabled in this setup. Records sync to your personal app and then to a connected team service. You leave overnight sharing enabled after the first workout, so sharing continues without another decision each night. Taking off the watch later would stop new readings while it is off, but would not erase information already synced.",
+  "The coach sees a low recovery estimate and asks about your readiness for practice. You say you feel ready, but the coach gives the app’s score more weight and changes your session. The estimate cannot explain an uncomfortable watch fit, an interrupted night, or how you actually feel. In this scenario, information shared to support you becomes a judgment you have little chance to question.",
+  "Staff review the shared recovery history alongside your workouts. You keep the connection active without asking which roles can see sleep information or whether they need it. A pattern of late or interrupted nights can reveal parts of your routine, even without explaining why they happened. That gives people at school a view into private time you may only have intended to share for recovery advice.",
+  "Your personal app and the team’s platform can each keep records under different agreements. You do not check what each company keeps when the accounts are connected or later disconnected. Depending on those agreements, processing may include improving the service as well as showing your team a report. You now have more than one place to contact about access or removal.",
+  "The team platform may use outside companies for hosting, storage, or analysis. Hudl’s school-athlete statement is one real example of a sports platform naming outside service providers. You have not asked the school for the provider list for your own setup. From your side, one connection can look simple even though several organizations may handle the information."
  ],
- sensor:[
- 'You arrive at school and connect the chest strap. You join practice without asking who receives your pulse readings or whether they are saved.',
- 'The strap sends heart-rate readings to a connected device. In this scenario, team software keeps a session report after the live display closes.',
- 'The coach uses the pulse summary to discuss exercise intensity. A number about your body does not explain your full experience.',
- 'Training and care staff can have different reasons to use body readings. You haven’t asked who can see what or what each person is allowed to do with it.',
- 'The company behind the team’s software handles the report too. Catapult’s policy, for example, includes heart-rate information and using data to develop products.',
- 'Other companies may help store the records or run the service. You might know the team has your readings without knowing which other organizations have them too.'
+ "sensor": [
+  "You arrive at school and staff ask you to connect a chest strap so they can follow your heart rate during exercise. You agree because it sounds useful for training. You do not ask whether the readings are only shown live or also saved, and you assume only the person watching practice will see them. The difference matters once a session report is created.",
+  "The strap detects electrical signals from your heartbeat and sends heart-rate readings to a connected device. In this scenario, team software saves a report linked to your session. You close the display after practice and assume the process is finished. The saved report can still be opened later even though the strap is no longer connected.",
+  "The coach reviews your pulse summary and asks whether you worked hard enough. You accept that the number tells the full story instead of describing how the session felt. Heart rate varies between people and with conditions, so a lower number alone cannot prove lower effort. Here, a body reading is being used to judge your work without enough context.",
+  "Training staff want the report for workload planning, while qualified care staff may have reasons to review readings for care. You agree to the team setup without asking whether those roles have different access. You may be comfortable discussing body information with a clinician while wanting tighter limits on who else sees it. Without those boundaries, a record can reach people beyond the care conversation you expected.",
+  "The team’s software company processes the saved report as part of running the service. You have not asked what the school’s agreement permits beyond displaying the session. Catapult’s policy, for example, includes heart-rate information and product improvement. A reading about your body can therefore remain useful to a company after your own workout has ended.",
+  "Outside companies may help store reports, maintain backups, or operate the software. Catapult publishes a list of providers used for those functions. You disconnect the strap without checking which organizations still hold records or who answers questions about them. The device has stopped sending, but the information already shared can remain in those systems."
  ]
 };
 for(const [id,sim] of Object.entries(simulations)){sim.steps.forEach((part,i)=>{part.text=narration[id][i];});sim.steps[0].title='You arrive at school and connect the '+(id==='vest'?'GPS vest':id==='watch'?'watch':'chest strap')+'.';}
-for(const sim of Object.values(simulations)){sim.changes.push({before:'The team relies on stored records without explaining breach preparation.',athlete:'Ask who holds the records and whom to contact if they are exposed.',team:'Limit unnecessary records and access, protect accounts with multifactor sign-in, and explain the incident-response plan.'});}
+const changes={
+ "vest": [
+  {
+   "before": "You accepted setup without checking what would be recorded.",
+   "athlete": "Before connecting, ask when the vest records, what it measures, and whether any collection is optional. Ask staff to show you the setup rather than assuming the device only works during drills. Keep a copy of the explanation so you can check it later.",
+   "team": "Give athletes a short explanation before collection starts, and collect only what the training task needs. Explain what happens if someone questions a setting or asks for an alternative, so speaking up feels possible."
+  },
+  {
+   "before": "A distance comparison became a judgment about your effort.",
+   "athlete": "Ask to see the report and how it affected your workload. Explain differences in drills, position, or time on the field, and ask staff to review the decision with that context. If the record or interpretation is wrong, ask for the correction to be included wherever the report is used.",
+   "team": "Compare sessions fairly and discuss results with the athlete before acting on them. A distance total should support a conversation, with a clear way to question a decision that seems wrong."
+  },
+  {
+   "before": "You assumed the report stayed with your coach.",
+   "athlete": "Ask which staff roles, software companies, and outside providers handle your records. Ask who can download them and whether they are used beyond coaching. Request a written summary of the school’s agreement and limits on optional sharing.",
+   "team": "Restrict access to people who need it and explain company uses in plain language. Review who can download reports and remove access when staff leave or their role changes."
+  },
+  {
+   "before": "You returned the vest without checking what happened to the files.",
+   "athlete": "Ask how long session records and downloaded copies stay, and what can be removed when you leave the team. Send a removal request to the named school contact and ask what was deleted or must remain. Protect your own account with a unique password and multifactor sign-in where available.",
+   "team": "Set a storage schedule, track copies and backups, and explain how removal requests are handled. Protect staff accounts and give athletes a clear contact and next steps if records are exposed."
+  }
+ ],
+ "watch": [
+  {
+   "before": "You accepted workout and overnight sharing together.",
+   "athlete": "Open the connected app settings with a staff member and ask which data types the team receives. Turn off optional sleep, location, or other private-time sharing you do not want, where the setup allows it. Ask what training-only option is available before accepting a wider connection.",
+   "team": "Explain each type of information separately and show athletes the controls. Ask only for information with a clear purpose, and explain how an athlete can raise concerns about optional collection."
+  },
+  {
+   "before": "A recovery estimate outweighed your account of how you felt.",
+   "athlete": "Ask which score changed your session and what staff think it means. Explain anything the watch missed, including poor fit or an interrupted night, and ask to review the decision together. Request a correction if the record is inaccurate.",
+   "team": "Treat sleep and recovery estimates as one input alongside the athlete’s experience. Explain the reason for a training change and provide a way to challenge an interpretation without being dismissed."
+  },
+  {
+   "before": "You left a connection active without checking who could see private-time records.",
+   "athlete": "Review connected accounts and ask who can open your sleep history. Limit optional sharing and remove connections you no longer use. Ask separately what the personal app and the team platform may do with records, because changing one account may not change the other.",
+   "team": "Limit which staff roles can see private-time information and review access regularly. Explain the companies involved and any uses beyond team reports before asking athletes to connect."
+  },
+  {
+   "before": "You assumed removing the watch would remove its history.",
+   "athlete": "Ask both the personal app and the school about saved records, exports, and backups. Disconnect unused services and request removal of information you no longer want shared, then check what the response actually covers. Use a unique password and multifactor sign-in where available.",
+   "team": "Explain how to stop future sharing and how to request removal of existing records. Set storage limits and provide a contact who can coordinate with the platform if data is exposed."
+  }
+ ],
+ "sensor": [
+  {
+   "before": "You connected without asking whether readings would be saved.",
+   "athlete": "Ask whether staff see a live pulse, a saved report, or both. Have them explain which information is necessary and what options exist before the first session. Ask to see a sample report so you understand what the strap will leave behind.",
+   "team": "Explain collection and storage before athletes connect. Use only the readings needed for the session’s purpose, and make it easy to ask questions without feeling like a difficult teammate."
+  },
+  {
+   "before": "A pulse number was treated as proof of your effort.",
+   "athlete": "Ask how the reading is being interpreted and describe how the exercise felt. If a number seems unusual, ask qualified staff to check the measurement and context before it changes your training. Ask for an inaccurate report or interpretation to be corrected.",
+   "team": "Avoid using one pulse value to label an athlete’s effort or health. Explain any training decision, include the athlete’s experience, and involve the right expertise when a reading raises a concern."
+  },
+  {
+   "before": "You did not ask where coaching access ended and care access began.",
+   "athlete": "Ask who can see live readings, saved reports, and any care-related notes. Say if you expected information shared for care to stay within that setting, and ask for clear access boundaries. Also ask what the software company and its providers may do with the report.",
+   "team": "Give each role only the access its work needs and explain the boundary between coaching and care. Review company agreements and staff permissions instead of making every body reading widely available."
+  },
+  {
+   "before": "You disconnected the strap without checking stored copies.",
+   "athlete": "Ask what remains on the receiver, in team software, and in any exported reports. Request removal where available and ask for a clear response about what remains and why. Protect your account with a unique password and multifactor sign-in where available.",
+   "team": "Set a schedule for removing unnecessary reports and explain how backups are handled. Secure staff accounts and tell athletes whom to contact, what was exposed, and what steps to take if there is a breach."
+  }
+ ]
+};
+for(const [id,sim] of Object.entries(simulations))sim.changes=changes[id];
 function getSimulation(id){if(!Object.hasOwn(simulations,id))throw new RangeError('Choose a valid device.');return simulations[id];}
 function getDataRoutes(id){
  getSimulation(id);
  const data={vest:'Practice location, speed, and distance',watch:'Workout readings and sleep estimates in this scenario',sensor:'Heart-rate readings from exercise'};
- const risk={vest:'A movement history can influence judgments about performance while access remains unclear.',watch:'Information about sleep brings private time into the team’s view.',sensor:'Body readings can influence training decisions while you may not know everyone who sees them.'};
+ const risk={
+ vest:'Linked to your name, speed and distance can become a lasting judgment about your effort. If staff ignore differences in drills or playing time, the report could lead to extra workload or a misleading performance assessment that others can revisit.',
+ watch:'Sleep estimates can expose patterns in your private routine to team staff. If those estimates are treated as proof that you were not taking recovery seriously, an incomplete record could affect your training and how staff view you.',
+ sensor:'A saved pulse report reveals information about your body to everyone given access. Staff could mistake a low heart rate for low effort, or read too much into an unusual value, and change your workload without hearing your explanation.'
+ };
  return [
- {data:data[id],recipient:'Team staff and the connected software service',risk:risk[id]},
- {data:'Your name, jersey number, and team videos',recipient:'The school and its video-platform company',risk:'Video can become statistics about you, separate from your own tracker.'},
- {data:'Records handled by the platform',recipient:'Companies providing storage or analysis, where used',risk:'You may not know which companies hold copies or whom to ask about removal.'}
+ {data:data[id],recipient:'Coaches, authorized team staff, and the connected software company',risk:risk[id]},
+ {data:'Your name, jersey number, and team videos, when the team uses a video platform',recipient:'The school and its video-platform company, such as Hudl',risk:'Video can be matched to your player profile and turned into movement statistics. Hudl also describes using videos to train its AI. You may expect a coach to review a play without realizing that footage can support further analysis and product improvement.'},
+ {data:'Saved reports, account details, and copies held for storage or analysis, depending on the service',recipient:'Outside companies that help the platform run, such as cloud-storage and backup providers',risk:'A record can remain in a backup or downloaded copy after you disconnect. If an account or system holding identifiable records is breached, someone outside the team could obtain them. Without a clear list of holders, you may not know whom to ask to remove or protect those copies.'}
  ];
 }
 const privacyRisks=[
- {title:'An unfair training judgment',text:'Running less distance doesn’t automatically mean you tried less. A recovery estimate doesn’t tell the whole story either. If staff rely on the number without talking to you, it could lead to an unfair training decision.',sources:['greene','ncaa']},
- {title:'What if a system is breached?',text:'If attackers get into a system holding your records, private information about your body or routine could get out. If names and contact details are there too, that could help someone target you with scams.',sources:['breach-context']},
- {title:'Uses beyond that day’s coaching',text:'Your information may help do more than plan practice. Catapult describes product development and commercial uses allowed by its agreements. Hudl says video and usage data may help train its AI.',sources:['catapult','hudl']}
+ {title:'An unfair training judgment',text:'Imagine being given extra running because your GPS total was lower, even though your drill involved less running. A watch could also suggest poor recovery when it missed part of your night, or a pulse number could be mistaken for proof of low effort. If staff act on that incomplete picture, you could receive the wrong workload or be seen as less committed. The privacy concern is that a personal record becomes a label others can use, while you may have little say in the interpretation or who sees it.',sources:['greene','corr','ncaa']},
+ {title:'What if a system is breached?',text:'If attackers get into a system holding identifiable reports, they could obtain details about an athlete’s routine or body that were never meant to be public. Names and contact details could make a convincing scam easier, such as a fake team message asking you to sign in. Stolen records could also be circulated or sold by an attacker. The harm depends on what the breached system actually holds, which is why collecting and keeping less information matters.',sources:['breach-context']},
+ {title:'Uses beyond that day’s coaching',text:'You may agree to tracking because you want help with training, while the agreement also allows the company to improve or develop products. Hudl describes using videos and usage data to train its AI, for example. The issue is losing a clear say over how information about you is reused after the original reason for sharing it. Ask whether a wider use is optional, who benefits from it, and what happens if you want it to stop.',sources:['catapult','hudl']}
 ];
-const saleExplanation='You shared it to help with training. But who else gets a copy? How long do they keep it, and what are they allowed to do with it? You might not get a clear view of that whole path. That’s the privacy concern I want you to notice.';
+const saleExplanation='You might know the coach has your report without knowing who else gets a copy. If nobody explains the full path, you cannot easily check access, correct a misleading record, or ask every holder about removal. Even careful account settings leave some processing with the school and its providers. That is why change has to include their rules and security, alongside the choices an athlete makes.';
+
 const api={wearables,references,getSimulation,getDataRoutes,privacyRisks,saleExplanation};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.AthleteStory=api;
 })(typeof window!=='undefined'?window:globalThis);
