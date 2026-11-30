@@ -1,0 +1,6 @@
+/* Fixed athlete illustration used throughout the simulation. */
+(function(root){
+'use strict';
+function draw(){return `<svg class="story-avatar is-small" viewBox="0 0 130 210" aria-hidden="true"><circle cx="65" cy="74" r="61" fill="#e5ece5"/><path d="M44 140L40 190M86 140L90 190" stroke="#182c39" stroke-width="15"/><path d="M40 190H28M90 190H102" stroke="#182c39" stroke-width="10" stroke-linecap="round"/><path d="M48 75H82L104 92 115 145H15L26 92Z" fill="#173c32" stroke="#182c39" stroke-width="2"/><path d="M52 72V88L65 96 78 88V72" fill="#b77b57" stroke="#182c39" stroke-width="1"/><ellipse cx="65" cy="49" rx="22" ry="28" fill="#b77b57" stroke="#182c39" stroke-width="1"/><path d="M43 40Q42 19 65 20Q87 19 87 40L82 36Q65 27 48 36Z" fill="#263039"/><path d="M58 60Q65 65 72 60" fill="none" stroke="#182c39" stroke-width="1.5"/><circle cx="57" cy="49" r="1.8" fill="#182c39"/><circle cx="73" cy="49" r="1.8" fill="#182c39"/><path d="M35 87L48 110M95 87L82 110" fill="none" stroke="#fff" stroke-width="3"/><text x="65" y="134" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700">7</text></svg>`;}
+const api={draw};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.AthleteCharacter=api;
+})(typeof window!=='undefined'?window:globalThis);

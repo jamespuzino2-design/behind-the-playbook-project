@@ -1,0 +1,1 @@
+function revealSource(){const id=decodeURIComponent(location.hash.slice(1));if(!id)return;const el=document.getElementById(id);if(!el)return;let parent=el.closest('details');if(parent)parent.open=true;el.scrollIntoView();}window.addEventListener('hashchange',revealSource);revealSource();
